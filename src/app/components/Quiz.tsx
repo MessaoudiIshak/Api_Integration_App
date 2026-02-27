@@ -106,7 +106,7 @@ export function Quiz() {
   const recommendedDest = destinations.find((d) => d.id === recommendedId);
 
   return (
-    <section className="py-24 px-4 bg-zinc-950">
+    <section id="quiz" className="py-24 px-4 bg-zinc-950 scroll-mt-20">
       <div className="container mx-auto max-w-3xl">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

@@ -91,29 +91,29 @@ export function Footer() {
             <h3 className="font-semibold mb-4 text-amber-400">Support</h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <a href="#" className="text-zinc-400 hover:text-amber-400 transition-colors">
+                <button type="button" className="text-zinc-400 hover:text-amber-400 transition-colors cursor-default">
                   Safety Guidelines
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#" className="text-zinc-400 hover:text-amber-400 transition-colors">
+                <button type="button" className="text-zinc-400 hover:text-amber-400 transition-colors cursor-default">
                   Travel Insurance
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#" className="text-zinc-400 hover:text-amber-400 transition-colors">
+                <button type="button" className="text-zinc-400 hover:text-amber-400 transition-colors cursor-default">
                   Terms & Conditions
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#" className="text-zinc-400 hover:text-amber-400 transition-colors">
+                <button type="button" className="text-zinc-400 hover:text-amber-400 transition-colors cursor-default">
                   Privacy Policy
-                </a>
+                </button>
               </li>
               <li>
-                <a href="#" className="text-zinc-400 hover:text-amber-400 transition-colors">
+                <button type="button" className="text-zinc-400 hover:text-amber-400 transition-colors cursor-default">
                   Cancellation Policy
-                </a>
+                </button>
               </li>
             </ul>
           </div>

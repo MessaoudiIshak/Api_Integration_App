@@ -10,6 +10,7 @@ export function Header() {
 
   const navLinks = [
     { href: "/#destinations", label: "Destinations" },
+    { href: "/#quiz", label: "Quiz" },
     { href: "/#our-story", label: "Our Story" },
     { href: "/#faq", label: "FAQ" },
   ];
@@ -55,7 +56,17 @@ export function Header() {
       <nav className="container mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-2 group">
+          <button
+            onClick={() => {
+              if (location.pathname !== "/") {
+                navigate("/");
+                setTimeout(() => window.scrollTo({ top: 0, behavior: "smooth" }), 100);
+              } else {
+                window.scrollTo({ top: 0, behavior: "smooth" });
+              }
+            }}
+            className="flex items-center gap-2 group cursor-pointer"
+          >
             <div className="relative">
               <Clock className="size-8 text-amber-400 group-hover:rotate-12 transition-transform duration-300" />
               <div className="absolute inset-0 bg-amber-400/20 blur-xl group-hover:bg-amber-400/30 transition-colors" />
@@ -63,7 +74,7 @@ export function Header() {
             <span className="text-xl font-bold bg-gradient-to-r from-amber-400 to-amber-200 bg-clip-text text-transparent">
               Chronos Luxe
             </span>
-          </Link>
+          </button>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-8">
